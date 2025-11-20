@@ -1,0 +1,30 @@
+[
+    {
+        "_id": "1",
+        "Title": "The Shawshank Redemption",
+        "Description": "Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency.",
+        "ImagePath": "https://example.com/shawshank.jpg",
+        "Genre": {
+            "Name": "Drama",
+            "Description": "Dramatic films"
+        },
+        "Director": {
+            "Name": "Frank Darabont",
+            "Bio": "Director bio..."
+        }
+    },
+    {
+        "_id": "2",
+        "Title": "The Matrix",
+        "Description": "A computer hacker learns from mysterious rebels about the true nature of his reality and his role in the war against its controllers.",
+        "ImagePath": "https://example.com/matrix.jpg",
+        "Genre": {
+            "Name": "Sci-Fi",
+            "Description": "Science fiction films"
+        },
+        "Director": {
+            "Name": "Lana Wachowski",
+            "Bio": "Director bio..."
+        }
+    }
+]
